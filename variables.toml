@@ -76,7 +76,7 @@ podman = "10.80.4.3"
 
 [email]
 # Define the IP addresses for the email server
-ipv4 = "10.80.1.254"
+ipv4 = "10.80.2.254"
 
 
 [wireguard.home]

@@ -12,8 +12,8 @@ PublishPort=[!!network.helium.ipv6!!]:53:53
 PublishPort=[!!network.helium.ipv6!!]:53:53/udp
 
 # Extra DNS port
-PublishPort=[!!network.hydrogen.ipv6!!]:!!dns.altport!!:53
-PublishPort=!!network.hydrogen.ipv4!!:!!dns.altport!!:53
+PublishPort=[!!network.helium.ipv6!!]:!!dns.altport!!:53
+PublishPort=!!network.helium.ipv4!!:!!dns.altport!!:53
 
 Volume=%E/config/knot:/config:ro
 Volume=%h/data/knot:/storage:rw,Z,U
