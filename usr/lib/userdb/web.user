@@ -9,6 +9,9 @@
     "shell": "/usr/sbin/nologin",
     "umask": 54,
     "nice": 0,
+    "environment": [
+        "XDG_CONFIG_HOME=/usr/local/by-username/web"
+    ],
     "privileged": {
         "hashedPassword": [
             "!"
