@@ -1,7 +1,7 @@
 // Source Code for maxchernoff.ca
 // https://github.com/gucci-on-fleek/maxchernoff.ca
 // SPDX-License-Identifier: MPL-2.0+ OR CC-BY-SA-4.0+
-// SPDX-FileCopyrightText: 2024 Max Chernoff
+// SPDX-FileCopyrightText: 2026 Max Chernoff
 
 /////////////
 /// Setup ///
@@ -13,8 +13,8 @@ var DSP_CLOUDFLARE = NewDnsProvider("cloudflare")
 var REG_MONITOR = NewRegistrar("DoH")
 
 // Define our IP addresses
-var IPv4 = "!!network.hydrogen.ipv4!!" // "152.53.36.213"
-var IPv6 = "!!network.hydrogen.ipv6!!" // "2a0a:4cc0:2000:172::1"
+var IPv4 = "!!network.helium.ipv4!!" // "152.53.36.213"
+var IPv6 = "!!network.helium.ipv6!!" // "2a0a:4cc0:2000:172::1"
 
 // Configure subdomains to not have email
 var MAIL_ALLOWED = []
@@ -90,13 +90,13 @@ function default_dmarc(policy, label, alignmentSPF) {
 MAIL_ALLOWED = ["@", "noreply"]
 D("maxchernoff.ca", REG_MONITOR,
     DnsProvider(DSP_KNOT, 0),
-    DefaultTTL("1d"),
+    DefaultTTL("15m"),
 
     ////////////////////
     /// Name Servers ///
     ////////////////////
 
-    NAMESERVER_TTL("1d"),
+    NAMESERVER_TTL("15m"),
 
     // The master nameserver
     NAMESERVER("ns.maxchernoff.ca."),
@@ -305,13 +305,13 @@ D("maxchernoff.ca", REG_MONITOR,
 MAIL_ALLOWED = ["@"]
 D("duck.tel", REG_MONITOR,
     DnsProvider(DSP_KNOT, 0),
-    DefaultTTL("1d"),
+    DefaultTTL("15m"),
 
     ////////////////////
     /// Name Servers ///
     ////////////////////
 
-    NAMESERVER_TTL("1d"),
+    NAMESERVER_TTL("15m"),
 
     // The master nameserver
     NAMESERVER("ns.maxchernoff.ca."),
