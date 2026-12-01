@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: MPL-2.0+ OR CC-BY-SA-4.0+
 # SPDX-FileCopyrightText: 2026 Max Chernoff
 [Match]
-Host=maxchernoff.ca
+Host=helium
 
 [NetDev]
 Name=wg1

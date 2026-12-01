@@ -29,7 +29,7 @@ import base.caddyfile
 		protocols h3
 	}
 	admin localhost:2019 {
-		origins caddy.metrics.hydrogen.duck.tel:9100
+		origins caddy.metrics.helium.duck.tel:9100
 	}
 
 	# Proxy DNS-over-TLS
@@ -330,7 +330,7 @@ duck.tel {
 }
 
 # Fallback hosts
-!!network.hydrogen.ipv4!!, [!!network.hydrogen.ipv6!!], * {
+!!network.helium.ipv4!!, [!!network.helium.ipv6!!], * {
 	# I've set the security options here to be as strict as possible since
 	# there's no valid reason for anyone to be here.
 	header {
@@ -364,7 +364,7 @@ duck.tel {
 }
 
 # Metrics
-http://caddy.metrics.hydrogen.duck.tel:9100 {
+http://caddy.metrics.helium.duck.tel:9100 {
 	bind 0.0.0.0
 
 	handle /metrics {

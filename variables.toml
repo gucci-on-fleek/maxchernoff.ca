@@ -108,7 +108,7 @@ boron.ipv6 = "fd80:80::4:0/120"
 
 [victoria-logs]
 # The port used to append logs
-ip   = "10.80.1.13"
+ip   = "10.80.2.13"
 port = "21660"
 
 # The port that Victoria Logs will listen on for syslog messages

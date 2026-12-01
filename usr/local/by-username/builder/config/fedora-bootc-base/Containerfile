@@ -25,6 +25,7 @@ FROM quay.io/fedora/fedora-minimal:!!fedora.version!! AS build
     polkit
     selinux-policy-targeted
     systemd
+    systemd-cryptsetup
     systemd-networkd
     systemd-pam
     systemd-resolved
