@@ -45,6 +45,7 @@ fcontext --add --seuser system_u --type container_ro_file_t '/var/lib/tex(/.*)?'
 fcontext --add --seuser system_u --type systemd_unit_file_t '/usr/local/by-username/[^/]+/systemd(/.*)?'
 fcontext --add --seuser user_u   --type container_file_t    '/var/home/[^/]+/data(/.*)?'
 fcontext --add --seuser user_u   --type container_file_t    '/var/lib/triggers(/.*)?'
+fcontext --add --seuser user_u   --type container_ro_file_t '/var/lib/upload(/.*)?'
 
 # Set the file context equivalents
 fcontext --add '/var/etc'          --equal '/etc'
